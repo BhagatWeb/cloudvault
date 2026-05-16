@@ -25,3 +25,5 @@ const insert = db.prepare('INSERT INTO files (id, name, size, category, owner_id
 files.forEach(f => insert.run(f.id, f.name, f.size, f.category, f.owner_id));
 
 console.log('✅ CloudVault seeded successfully!');
+
+// Seed files updated
