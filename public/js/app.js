@@ -21,3 +21,5 @@ async function req(endpoint, opts = {}) {
   if (!res.ok) throw new Error(data.error || 'Request failed');
   return data;
 }
+
+// Bearer token check
