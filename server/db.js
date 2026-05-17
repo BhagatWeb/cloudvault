@@ -28,3 +28,5 @@ db.exec(`
 `);
 
 module.exports = db;
+
+// WAL mode pragma
