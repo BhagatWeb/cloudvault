@@ -29,3 +29,5 @@ Open `http://localhost:3003` in your browser.
 
 ## 📝 License
 MIT — Built by CloudVault Team
+
+<!-- API docs updated -->
