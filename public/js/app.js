@@ -23,3 +23,5 @@ async function req(endpoint, opts = {}) {
 }
 
 // Bearer token check
+
+// Clear auth helper
